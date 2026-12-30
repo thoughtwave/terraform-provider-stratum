@@ -1,0 +1,7 @@
+terraform-provider-stratum
+dist/
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraformrc
+crash.log
